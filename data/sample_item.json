@@ -1,0 +1,11 @@
+{
+  "id": "a1-gram-001",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "present_simple_regular",
+  "mechanics": "cloze_mcq", 
+  "prompt": "Todas las mañanas yo ______ con mi familia huevos y pan.",
+  "options": ["desayunar", "desayuno", "desayunamos"],
+  "answer": "Desayuno",
+  "rationale": "A diferencia del inglés, en español los verbos tienen una conjugación que modifica su forma dependiendo del pronombre, por ejemplo, el verbo Desayunar, en su forma de presente simple, con el pronombre Yo, cambia a Desayuno, resultando en Yo desayuno."
+}
